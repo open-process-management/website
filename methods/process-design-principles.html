@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four principles for process landscapes that last – Open Process Management</title>
+<meta name="description" content="A method for designing business processes that stay clear and maintainable for years: Business Process Layer, Business Object Separation, Legal Document Boundaries and Context-Aware Workflows.">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html" aria-label="Open Process Management, home">
+      <svg width="44" height="20" viewBox="0 0 44 20" aria-hidden="true">
+        <circle cx="9" cy="10" r="7" fill="none" stroke="#12322B" stroke-width="2"/>
+        <line x1="16" y1="10" x2="28" y2="10" stroke="#12322B" stroke-width="2"/>
+        <circle cx="35" cy="10" r="6.5" fill="#F2C230" stroke="#12322B" stroke-width="3"/>
+      </svg>
+      Open Process Management
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="../index.html#manifesto">Manifesto</a>
+      <a href="../index.html#methods">Methods</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#involve">Get involved</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+  <div class="article-head">
+  <a class="back" href="../index.html#methods">All methods</a>
+
+  <h1>Four principles for process landscapes that last</h1>
+  <p class="byline">By Ralph Soika</p>
+
+  <p class="standfirst">Business process projects rarely fail because of technology. They fail because process digitalization is misunderstood. This article describes a method for designing processes that stay clear, maintainable and ready for automation over many years.</p>
+  </div>
+
+  <div class="article-layout">
+    <nav class="toc" aria-label="Contents">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#misunderstanding">The misunderstanding</a></li>
+        <li><a href="#business-process-layer">Business Process Layer</a></li>
+        <li><a href="#business-object-separation">Business Object Separation</a></li>
+        <li><a href="#legal-document-boundaries">Legal Document Boundaries</a></li>
+        <li><a href="#context-aware-workflows">Context-Aware Workflows</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+      </ol>
+    </nav>
+    <div class="article-body">
+
+
+  <h2 id="misunderstanding">The misunderstanding</h2>
+  <p>Digitalization is usually driven by IT. That makes sense at first glance: IT is the backbone of a modern company, so many fundamental decisions end up there. The questions are familiar. How do we make processes faster? How do we get information to people sooner? How can AI make the company smarter?</p>
+  <p>Two approaches are common, and both tend to disappoint:</p>
+  <ul>
+    <li><strong>Buy a technology and build a solution with it.</strong> IT gets a powerful new tool, but the business does not get a solution it can actually use.</li>
+    <li><strong>Introduce an “easy” process tool</strong> that lets everyone build their own processes. Enthusiasm fades after a while, because real business processes are rarely easy.</li>
+  </ul>
+  <p>Both approaches start from the technology. But digitalization is a management task. Its job is to translate the company’s strategy into IT, not the other way round. Process management therefore has to stay open: open to strategies, to questions nobody has asked yet, and to ideas that may change the company.</p>
+  <p>Four principles help to put this into practice:</p>
+
+  <ul class="principles-overview">
+    <li><strong>Business Process Layer</strong> – start with the business, not with the system.</li>
+    <li><strong>Business Object Separation</strong> – one business object, one workflow.</li>
+    <li><strong>Legal Document Boundaries</strong> – one legal document, one workflow.</li>
+    <li><strong>Context-Aware Workflows</strong> – every workflow knows where it belongs.</li>
+  </ul>
+
+  <h2 id="business-process-layer">Business Process Layer</h2>
+  <p class="rule">Process design starts with a business-level description of what the company does, separate from any technical or organizational detail.</p>
+  <p>The Business Process Layer describes the core activities of a company, such as sales, purchasing, innovation or accounts receivable. It names goals and responsibilities. Only after that are the operational workflows derived from it.</p>
+  <div class="example">
+    <h3>Example: accounts receivable</h3>
+    <p>Accounts receivable covers every financial transaction on the customer side: invoicing, corrections, credit notes, payments and the management of open receivables. The Business Process Layer describes this area at a strategic level. The concrete workflows for invoices, credit notes, dunning and payment runs are operational forms derived from it.</p>
+  </div>
+  <p>The benefit: technical requirements and interface details cannot distort the process design from the start. Workflows rest on sound business logic.</p>
+
+  <h2 id="business-object-separation">Business Object Separation</h2>
+  <p class="rule">Every independent business object gets its own workflow, no matter how external systems deliver or package the data.</p>
+  <p>Different business objects follow different logic, involve different people and serve different goals. The workflows should be defined by business reality, not by the shape of a data feed.</p>
+  <div class="example">
+    <h3>Example: one data feed, three business objects</h3>
+    <p>An ERP system exports invoices, credit notes and corrected invoices as XML files with the same schema. Only a type field tells them apart. Technically, this is a single data stream. From a business point of view, these are three different objects, and they need three separate workflows.</p>
+  </div>
+  <p>This keeps the process architecture free of technical shortcuts, and each workflow stays lean, understandable and easy to maintain.</p>
+
+  <h2 id="legal-document-boundaries">Legal Document Boundaries</h2>
+  <p class="rule">Every legally independent document gets its own workflow, because each one carries its own legal meaning, requirements and consequences.</p>
+  <p>Business documents are a practical guide to where one workflow ends and the next begins. Documents are not just output formats. An offer is not a contract, and an invoice has different legal consequences from a payment reminder. The process architecture should reflect that.</p>
+  <div class="example">
+    <h3>Example: invoice and dunning</h3>
+    <p>A company models its invoice workflow and later adds the payment reminder as an additional step. It seems convenient, but the invoice and the reminder are legally distinct, with their own requirements, deadlines and responsibilities.</p>
+    <p>The better design: the reminder becomes a workflow of its own that references the invoice. Both stay focused, legally clean and can be maintained independently.</p>
+  </div>
+  <p>The rule of thumb: legally different processes stay separate, even when they belong together functionally.</p>
+
+  <h2 id="context-aware-workflows">Context-Aware Workflows</h2>
+  <p class="rule">Every workflow knows its own context – its relationships and links to other workflows – and carries it with it.</p>
+  <p>No business transaction stands alone. A document belongs to a larger process, an order belongs to a campaign, a request belongs to a project. Workflows should be modelled so that they know and carry this context, making it available to people and to AI systems alike.</p>
+  <div class="example">
+    <h3>Example: the payment run</h3>
+    <p>A company bundles hundreds of invoices into one payment run and submits it to the bank. The obvious design would let the payment run keep a list of its invoices. The better design reverses the direction: each invoice records which payment run it belongs to. A question like “show all invoices in payment run Bank-1” is still easy to answer, and the payment run does not have to maintain a list.</p>
+    <figure>
+      <svg viewBox="0 0 560 200" role="img" aria-labelledby="fig-title">
+        <title id="fig-title">Three invoices each point to the payment run they belong to</title>
+        <rect class="fig-box" x="10" y="14" width="150" height="46" rx="8"/>
+        <text class="fig-label" x="85" y="42" text-anchor="middle">Invoice 1041</text>
+        <rect class="fig-box" x="10" y="78" width="150" height="46" rx="8"/>
+        <text class="fig-label" x="85" y="106" text-anchor="middle">Invoice 1042</text>
+        <rect class="fig-box" x="10" y="142" width="150" height="46" rx="8"/>
+        <text class="fig-label" x="85" y="170" text-anchor="middle">Invoice 1043</text>
+        <path class="fig-ref" d="M160 37 C 260 37, 300 101, 380 101"/>
+        <path class="fig-ref" d="M160 101 H 380"/>
+        <path class="fig-ref" d="M160 165 C 260 165, 300 101, 380 101"/>
+        <text class="fig-small" x="250" y="94" text-anchor="middle">belongs to</text>
+        <rect class="fig-box-key" x="380" y="72" width="170" height="58" rx="8"/>
+        <text class="fig-label" x="465" y="106" text-anchor="middle">Payment run Bank-1</text>
+      </svg>
+      <figcaption>The invoices point to the payment run. The payment run does not need to keep a list.</figcaption>
+    </figure>
+  </div>
+  <p>Context-aware workflows are the foundation for intelligent automation. An AI system that analyses a workflow can load its complete context, including linked workflows, without expensive searches in the other direction. AI is only as good as the context it is given.</p>
+
+  <h2 id="conclusion">Conclusion</h2>
+  <p>These four principles come from practice. They help avoid the typical mistakes of process digitalization and lead to process landscapes that stay maintainable and extensible over many years, especially as AI becomes part of everyday work.</p>
+  <p>Combined with the five principles of the <a href="../index.html#manifesto">Open Process Management Manifesto</a>, they keep organizations in control of their processes: technically through openness, and methodically through clear design.</p>
+
+  <p class="note">An earlier version of this article was published in German on <a href="https://www.imixs.com/was-ist-open-process-management/">imixs.com</a>. Do you work with a different method? <a href="../index.html#involve">Propose an article</a>.</p>
+    </div>
+  </div>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Open Process Management</strong> is a vendor-neutral community initiative.</p>
+      <p>Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/open-process-management">GitHub</a>
+      <a href="#">Imprint</a>
+      <a href="#">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

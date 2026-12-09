@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Process Management – Your processes belong to you</title>
+<meta name="description" content="Open Process Management is a vendor-neutral community around five checkable principles that keep organizations in control of their business processes.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Open Process Management, home">
+      <svg width="44" height="20" viewBox="0 0 44 20" aria-hidden="true">
+        <circle cx="9" cy="10" r="7" fill="none" stroke="#12322B" stroke-width="2"/>
+        <line x1="16" y1="10" x2="28" y2="10" stroke="#12322B" stroke-width="2"/>
+        <circle cx="35" cy="10" r="6.5" fill="#F2C230" stroke="#12322B" stroke-width="3"/>
+      </svg>
+      Open Process Management
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#manifesto">Manifesto</a>
+      <a href="#methods">Methods</a>
+      <a href="#projects">Projects</a>
+      <a href="#involve">Get involved</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Your processes belong to you.</h1>
+        <p class="lead">Business processes outlive the software that runs them. Open Process Management is a vendor-neutral community around five principles that keep organizations in control of their own processes.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#manifesto">Read the manifesto</a>
+          <a class="button button-secondary" href="https://github.com/open-process-management/manifesto/blob/main/SIGNATORIES.md">Sign the manifesto</a>
+        </div>
+      </div>
+
+      <svg class="diagram" viewBox="0 0 640 300" role="img" aria-labelledby="diagram-title">
+        <title id="diagram-title">A business process that starts inside a closed platform and continues outside of it</title>
+        <!-- closed platform, with a gap where the process leaves -->
+        <path class="boundary" d="M380 150 V20 H20 V280 H380 V188"/>
+        <text class="boundary-label" x="36" y="46">Closed platform</text>
+
+        <!-- inside -->
+        <circle class="event" cx="62" cy="168" r="17"/>
+        <line class="flow" x1="79" y1="168" x2="112" y2="168"/>
+        <rect class="task" x="112" y="138" width="112" height="60" rx="10"/>
+        <text class="task-label" x="168" y="173" text-anchor="middle">Receive order</text>
+        <line class="flow" x1="224" y1="168" x2="262" y2="168"/>
+        <path class="gateway" d="M290 140 L318 168 L290 196 L262 168 Z"/>
+
+        <!-- the escape: flow leaves through the gap -->
+        <path class="flow flow-escape" d="M318 168 H468"/>
+
+        <g class="after-escape">
+          <rect class="task task-open" x="468" y="138" width="112" height="60" rx="10"/>
+          <text class="task-label" x="524" y="166" text-anchor="middle">Your process,</text>
+          <text class="task-label" x="524" y="184" text-anchor="middle">your rules</text>
+          <line class="flow" x1="524" y1="198" x2="524" y2="244"/>
+          <circle class="event event-end" cx="524" cy="262" r="16"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <section class="block" id="manifesto" aria-labelledby="manifesto-title">
+    <div class="wrap">
+      <h2 id="manifesto-title">The manifesto</h2>
+      <p class="intro">Too often, processes are locked inside proprietary formats, closed platforms and vendor-controlled databases. Every change of tool becomes an expensive migration, and every change of license becomes a business risk. We believe organizations must stay in control of their own processes. These five principles say what that takes, and each one can be checked.</p>
+
+      <ol class="principles">
+        <li class="principle">
+          <h3>Open Source</h3>
+          <p>The software that executes processes can be read, run, modified and shared by anyone. Essential functionality is not held back in a proprietary edition.</p>
+          <p class="check"><strong>Check</strong>Can you run the full system without buying a license?</p>
+        </li>
+        <li class="principle">
+          <h3>Open Standards</h3>
+          <p>Process definitions use an open standard such as BPMN 2.0, DMN or CMMN, or at least an openly documented, portable format.</p>
+          <p class="check"><strong>Check</strong>Could you open your process models in another tool?</p>
+        </li>
+        <li class="principle">
+          <h3>Open Interfaces</h3>
+          <p>Processes can be started, controlled and queried through documented, open interfaces, and the software can be extended without changing its core.</p>
+          <p class="check"><strong>Check</strong>Can your other systems talk to it without a vendor's help?</p>
+        </li>
+        <li class="principle">
+          <h3>Open Data</h3>
+          <p>Organizations decide where their processes run. All process data, including history and audit trails, stays accessible and can be exported at any time.</p>
+          <p class="check"><strong>Check</strong>Could you take all your data with you tomorrow?</p>
+        </li>
+        <li class="principle">
+          <h3>Open Participation</h3>
+          <p>Development happens in public. Issues, discussions and decisions are visible, contributions are welcome, and anyone may build on the software.</p>
+          <p class="check"><strong>Check</strong>Can you see what is planned, and help shape it?</p>
+        </li>
+      </ol>
+
+      <p class="manifesto-links">
+        <a href="https://github.com/open-process-management/manifesto">Read the full manifesto</a>
+        &nbsp;or&nbsp;
+        <a href="https://github.com/open-process-management/manifesto/blob/main/SIGNATORIES.md">see who has signed it</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="block" id="methods" aria-labelledby="methods-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="methods-title">Openness is the foundation, not the goal</h2>
+        <p>Digitalization is a management task, not just an IT project. Good processes begin with an understanding of the business: its goals, its responsibilities and its legal realities. Only then comes the choice of technology.</p>
+        <p>That is why this community shares methods and experience, not just software. Practitioners describe how they design processes that stay clear and adaptable for years.</p>
+      </div>
+      <div>
+        <div class="article">
+          <h3><a href="methods/process-design-principles.html">Four principles for process landscapes that last</a></h3>
+          <p class="byline">Ralph Soika</p>
+          <p>Why every invoice, credit note and payment reminder deserves its own workflow, and why each workflow should know where it belongs.</p>
+        </div>
+        <div class="article article-empty">
+          <h3>Your method here</h3>
+          <p>Do you have an approach that works in practice? <a href="#involve">Propose an article</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h2 id="projects-title">Projects</h2>
+      <p>Open source projects that work in the spirit of the manifesto. Each project assesses itself against the five principles, openly and by the same criteria.</p>
+
+      <table class="directory">
+        <caption>Self-assessment against the five principles</caption>
+        <thead>
+          <tr>
+            <th scope="col">Project</th>
+            <th scope="col">What it does</th>
+            <th scope="col" class="p">Source</th>
+            <th scope="col" class="p">Standards</th>
+            <th scope="col" class="p">Interfaces</th>
+            <th scope="col" class="p">Data</th>
+            <th scope="col" class="p">Participation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name"><a href="https://www.imixs.org">Imixs-Workflow</a></td>
+            <td class="desc">Workflow engine for human-centric business processes based on BPMN 2.0.</td>
+            <td class="p" data-label="Source"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p" data-label="Standards"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p" data-label="Interfaces"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p" data-label="Data"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p" data-label="Participation"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+          </tr>
+          <tr class="row-empty">
+            <td class="name">Your project</td>
+            <td class="desc">Does your project share these principles? <a href="#involve">Propose it for the directory</a>.</td>
+            <td class="p" data-label="Source"><span class="mark" role="img" aria-label="Not assessed"></span></td>
+            <td class="p" data-label="Standards"><span class="mark" role="img" aria-label="Not assessed"></span></td>
+            <td class="p" data-label="Interfaces"><span class="mark" role="img" aria-label="Not assessed"></span></td>
+            <td class="p" data-label="Data"><span class="mark" role="img" aria-label="Not assessed"></span></td>
+            <td class="p" data-label="Participation"><span class="mark" role="img" aria-label="Not assessed"></span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="legend" aria-hidden="true">
+        <span><span class="mark mark-yes"></span> Fulfilled</span>
+        <span><span class="mark mark-partial"></span> Partly fulfilled</span>
+        <span><span class="mark"></span> Not fulfilled</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="involve" aria-labelledby="involve-title">
+    <div class="wrap">
+      <h2 id="involve-title">Get involved</h2>
+      <p>This community is open to developers, decision makers and independent practitioners. No programming skills required.</p>
+
+      <div class="involve">
+        <div>
+          <h3>Sign the manifesto</h3>
+          <p>Show that you share the principles, as an individual or on behalf of your open source project.</p>
+          <a href="https://github.com/open-process-management/manifesto/blob/main/SIGNATORIES.md">Sign the manifesto</a>
+        </div>
+        <div>
+          <h3>Propose a project</h3>
+          <p>Know a project that belongs in the directory? Maintainers are welcome to write their own presentation.</p>
+          <a href="mailto:contact@open-process-management.org?subject=Project%20proposal">Propose a project</a>
+        </div>
+        <div>
+          <h3>Write an article</h3>
+          <p>Share a method, a case study or lessons learned. Independent practitioners can also be listed with their focus.</p>
+          <a href="mailto:contact@open-process-management.org?subject=Article%20proposal">Propose an article</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p><strong>Open Process Management</strong> is a vendor-neutral community initiative.</p>
+      <p>Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/open-process-management">GitHub</a>
+      <a href="#">Imprint</a>
+      <a href="#">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

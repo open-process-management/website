@@ -13,10 +13,10 @@
   --signal:      #FFC61A;
 
   --sans:  "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
-
+  
   --wrap: 72rem;
   --gutter: clamp(1.25rem, 4vw, 3rem);
+  --font: Arial, Helvetica, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -28,7 +28,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--font);
   font-size: 1.125rem;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
@@ -149,12 +149,12 @@ section.block { padding: clamp(3.5rem, 8vw, 6rem) 0; border-top: 1px solid var(-
 
 /* Project directory */
 .directory { width: 100%; border-collapse: collapse; margin-top: 2rem; font-family: var(--sans); font-size: 1rem; }
-.directory caption { text-align: left; font-family: var(--serif); color: var(--muted); padding-bottom: 1rem; }
+.directory caption { text-align: left; font-family: var(--font); color: var(--muted); padding-bottom: 1rem; }
 .directory th, .directory td { text-align: left; padding: 1rem 0.75rem 1rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 .directory thead th { font-size: 0.85rem; font-weight: 700; color: var(--muted); border-bottom: 2px solid var(--accent); }
 .directory .p { width: 5.5rem; text-align: center; padding-right: 0; }
 .directory .name { white-space: nowrap; font-weight: 800; font-size: 1.1rem; }
-.directory .desc { color: var(--muted); font-family: var(--serif); }
+.directory .desc { color: var(--muted); font-family: var(--font); }
 .mark { display: inline-block; width: 0.95rem; height: 0.95rem; border-radius: 50%; border: 2px solid var(--accent); vertical-align: middle; }
 .mark-yes { background: var(--accent); }
 .mark-partial { background: linear-gradient(90deg, var(--accent) 50%, transparent 50%); }

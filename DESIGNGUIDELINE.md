@@ -76,6 +76,9 @@ Blue means "this matters / start here". Green means "practical tip". Yellow is a
 ### Header
 Sticky, white with slight transparency and blur, 1px bottom line. The logo is drawn with `currentColor`; the right dot is filled with the yellow `--signal` (class `logo-dot`). Nav links are muted and get a gray pill background on hover.
 
+### Eyebrow
+`.eyebrow` is a small uppercase label above a headline, with a yellow dot that echoes the logo. On the home page it names the initiative ("Open Process Management") above the hero headline. Use it once per page at most.
+
 ### Buttons
 - `.button.button-primary`: soft blue background (`--info-bg`), dark gray border and text (`--ink-soft`); on hover a slightly stronger blue. Use once per view for the main action. It should invite, not shout.
 - `.button.button-secondary`: white with 1px border.
@@ -128,7 +131,7 @@ Diagrams are inline SVG and styled by CSS classes, never by hard-coded colours.
 **Do**
 - Use the CSS variables for every colour.
 - Use 1px borders and gray surfaces to group content.
-- Use blue and green only for callouts and the primary button, yellow only for `.highlight` and the logo dot.
+- Use blue and green only for callouts and the primary button, yellow only for `.highlight`, the logo dot and the eyebrow dot.
 - Check new pages on a narrow screen (below 44rem).
 
 **Don't**

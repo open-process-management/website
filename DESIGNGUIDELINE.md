@@ -6,7 +6,7 @@ This document describes the visual design of the Open Process Management website
 
 1. **Quiet and readable.** The site is mostly read, not clicked. White space, clear typography and calm surfaces come first.
 2. **Grayscale by default.** The whole site uses white and a fine scale of grays. There are no brand colors for decoration.
-3. **Colour carries meaning.** Colour appears only in callouts (blue = info, green = tip). Because nothing else is coloured, these stand out immediately.
+3. **Colour carries meaning.** Colour appears only in callouts (blue = info, green = tip), in the soft blue primary button and in the yellow highlighter marker. Because nothing else is coloured, these stand out immediately.
 4. **Hairlines, not heavy borders.** Structure comes from 1px lines and light gray surfaces, not from thick rules or strong backgrounds.
 5. **Content before technology.** The design should never compete with the text. If in doubt, leave it out.
 
@@ -29,18 +29,27 @@ All colours are defined as CSS custom properties in `:root` in `css/style.css`. 
 | `--muted`       | `#71717A` | Secondary text: lead, bylines, captions, nav |
 | `--accent`      | `#52525B` | Legacy name, mid gray |
 | `--accent-dark` | `#18181B` | Legacy name, focus outline |
-| `--signal`      | `#E4E4E7` | Legacy name, text marker (`.highlight`) |
 
-`--accent`, `--accent-dark` and `--signal` were blue and yellow in an earlier version. They are kept as gray aliases so existing markup keeps working. Do not reintroduce colour through them.
+`--accent` and `--accent-dark` were blue in an earlier version. They are kept as gray aliases so existing markup keeps working. Do not reintroduce colour through them.
 
-### Callout colours
+### Accent colours: soft blue, green and yellow
 
-These are the only colours on the site. They are set inside the callout classes, not in `:root`.
+These are the only colours on the site. They are also defined in `:root`.
 
-| Callout         | Background | Left border | Icon      |
-|-----------------|------------|-------------|-----------|
-| `.callout-info` | `#EFF6FF`  | `#60A5FA`   | `#3B82F6` |
-| `.callout-tip`  | `#F0FDF4`  | `#4ADE80`   | `#22C55E` |
+| Variable          | Value     | Use |
+|-------------------|-----------|-----|
+| `--info-bg`       | `#EFF6FF` | Info callout and primary button background |
+| `--info-bg-hover` | `#DBEAFE` | Primary button hover |
+| `--info-line`     | `#BFDBFE` | Light blue line (reserve) |
+| `--info-border`   | `#60A5FA` | Info callout left border, button hover border |
+| `--info-icon`     | `#3B82F6` | Info callout icon |
+| `--info-text`     | `#1E40AF` | Dark blue text (reserve) |
+| `--tip-bg`        | `#F0FDF4` | Tip callout background |
+| `--tip-border`    | `#4ADE80` | Tip callout left border |
+| `--tip-icon`      | `#22C55E` | Tip callout icon |
+| `--signal`        | `#FACC15` | Highlighter marker (`.highlight`) and the logo dot |
+
+Blue means "this matters / start here". Green means "practical tip". Yellow is a highlighter for one or two key words in a headline (e.g. "you." in the hero). Use them only in these roles.
 
 ## Typography
 
@@ -65,10 +74,10 @@ These are the only colours on the site. They are set inside the callout classes,
 ## Components
 
 ### Header
-Sticky, white with slight transparency and blur, 1px bottom line. The logo is drawn with `currentColor` and a light gray fill. Nav links are muted and get a gray pill background on hover.
+Sticky, white with slight transparency and blur, 1px bottom line. The logo is drawn with `currentColor`; the right dot is filled with the yellow `--signal` (class `logo-dot`). Nav links are muted and get a gray pill background on hover.
 
 ### Buttons
-- `.button.button-primary`: black (`--ink`) background, white text. Use once per view for the main action.
+- `.button.button-primary`: soft blue background (`--info-bg`), dark gray border and text (`--ink-soft`); on hover a slightly stronger blue. Use once per view for the main action. It should invite, not shout.
 - `.button.button-secondary`: white with 1px border.
 
 ### Cards
@@ -119,13 +128,15 @@ Diagrams are inline SVG and styled by CSS classes, never by hard-coded colours.
 **Do**
 - Use the CSS variables for every colour.
 - Use 1px borders and gray surfaces to group content.
-- Use blue and green only for callouts.
+- Use blue and green only for callouts and the primary button, yellow only for `.highlight` and the logo dot.
 - Check new pages on a narrow screen (below 44rem).
 
 **Don't**
 - Add brand colours, gradients or shadows.
+- Use solid, saturated button backgrounds (e.g. black or strong blue).
 - Use thick borders or coloured section backgrounds.
 - Put more than one coloured callout in a section.
+- Use `.highlight` more than once per page, or on whole sentences.
 - Add inline `style` attributes or hard-coded colours in HTML or SVG.
 
 ## Dark mode

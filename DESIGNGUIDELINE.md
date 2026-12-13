@@ -49,7 +49,7 @@ These are the only colours on the site. They are also defined in `:root`.
 | `--tip-icon`      | `#22C55E` | Tip callout icon |
 | `--signal`        | `#FACC15` | Highlighter marker (`.highlight`) and the logo dot |
 
-Blue means "this matters / start here". Green means "practical tip". Yellow is a highlighter for one or two key words in a headline (e.g. "you." in the hero). Use them only in these roles.
+Blue means "this matters / start here" and stands for **open software** (principles 1–3: Source, Standards, Interfaces). Green means "practical tip" and stands for **open processes** (principles 4–5: Data, Participation). Yellow is a highlighter for one or two key words in a headline (e.g. "you." in the hero). Use them only in these roles.
 
 ## Typography
 
@@ -102,11 +102,23 @@ Use callouts for content that must stand out. The icon is added by CSS, so the m
 - Use at most one coloured callout per section. Do not use callouts on the home page.
 - Do not invent new callout colours. If something is neither info nor tip, use an example box or plain text.
 
+### Principle groups
+The five principles belong together, so they always stay in **one** list (`.principles`), never split into separate cards. The group is shown by a 4px coloured left border on each row:
+
+- `.principle.p-software` (blue): Open Source, Open Standards, Open Interfaces
+- `.principle.p-process` (green): Open Data, Open Participation
+
+The check question (`.check`) sits in a rounded box tinted with the group colour (`--info-bg` / `--tip-bg`).
+
+A small legend above the list (`.principle-legend` with `.lg-software` / `.lg-process`) names the two groups and the question each one answers.
+
+The numbering runs from 01 to 05 without a break. The project table repeats the grouping in a header row (`.group-row` with `.g-software` / `.g-process`), with a hairline (`.g-start`) between the groups.
+
 ### Example boxes
 `.example` is a neutral gray box (`--subtle`, 1px border) for case studies and illustrations. Its `h3` is a small uppercase label.
 
 ### Tables
-`.directory` is a bordered card with a light gray header row. Status marks: `.mark` (empty circle), `.mark-partial` (half filled), `.mark-yes` (filled black).
+`.directory` is a bordered card with a light gray header row. Status marks: `.mark` (empty circle, not fulfilled), `.mark-partial` (half filled), `.mark-yes` (filled black), `.mark-na` (short gray dash, not applicable). Libraries and tools often do not touch the process principles; use `.mark-na` there, never an empty circle. Under each project name, `.kind` names the type of project (e.g. Workflow engine, Library, Tool).
 
 ### Article pages
 - `.back` link with arrow, `h1`, `.byline`, `.standfirst` (muted lead), all inside `.article-head`.

@@ -80,31 +80,35 @@
         
         </p>
 
+      <ul class="principle-legend">
+        <li class="lg-software"><strong>Open software</strong> How open is the software that runs your processes?</li>
+        <li class="lg-process"><strong>Open processes</strong> How open are your processes to the organization and its people?</li>
+      </ul>
       <ol class="principles">
-        <li class="principle">
+        <li class="principle p-software">
           <h3>Open Source</h3>
-          <p>The software that executes processes can be read, run, modified and shared by anyone. Essential functionality is not held back in a proprietary edition.</p>
-          <p class="check"><strong>Check</strong>Can you run the full system without buying a license?</p>
+          <p>The software that executes processes can be read, run, modified and shared by anyone. Essential functionality is not held back in a proprietary edition, and development happens in public.</p>
+          <p class="check"><strong>Check</strong>Can you run the full system without buying a license – and see how it is developed?</p>
         </li>
-        <li class="principle">
+        <li class="principle p-software">
           <h3>Open Standards</h3>
           <p>Process definitions use an open standard such as BPMN 2.0, DMN or CMMN, or at least an openly documented, portable format.</p>
           <p class="check"><strong>Check</strong>Could you open your process models in another tool?</p>
         </li>
-        <li class="principle">
+        <li class="principle p-software">
           <h3>Open Interfaces</h3>
           <p>Processes can be started, controlled and queried through documented, open interfaces, and the software can be extended without changing its core.</p>
           <p class="check"><strong>Check</strong>Can your other systems talk to it without a vendor's help?</p>
         </li>
-        <li class="principle">
+        <li class="principle p-process">
           <h3>Open Data</h3>
           <p>Organizations decide where their processes run. All process data, including history and audit trails, stays accessible and can be exported at any time.</p>
-          <p class="check"><strong>Check</strong>Could you take all your data with you tomorrow – and use it with any tool or AI you choose?</p>
+          <p class="check"><strong>Check</strong>Could you take all your data with you tomorrow?</p>
         </li>
-        <li class="principle">
+        <li class="principle p-process">
           <h3>Open Participation</h3>
-          <p>Development happens in public. Issues, discussions and decisions are visible, contributions are welcome, and anyone may build on the software.</p>
-          <p class="check"><strong>Check</strong>Can you see what is planned, and help shape it?</p>
+          <p>Everyone involved in a process can take part in it – not only those with a license, a special client or IT training. Neither per-user costs nor technical barriers decide who is included. A process that reaches only a few of the people involved has not been digitalized. It has only been moved.</p>
+          <p class="check"><strong>Check</strong>Can every person involved in your process take part in it – without an extra license, special software or help from IT?</p>
         </li>
       </ol>
 
@@ -140,30 +144,44 @@
   <section class="block" id="projects" aria-labelledby="projects-title">
     <div class="wrap">
       <h2 id="projects-title">Projects</h2>
-      <p>Open source projects that work in the spirit of the manifesto. Each project assesses itself against the five principles, openly and by the same criteria.</p>
+      <p>Open source projects that work in the spirit of the manifesto – from complete workflow engines to small libraries that do one thing well. Each project assesses itself against the five principles, openly and by the same criteria. Libraries and tools often touch only the software principles, and that is fine.</p>
 
       <table class="directory">
         <caption>Self-assessment against the five principles</caption>
         <thead>
+          <tr class="group-row">
+            <td colspan="2"></td>
+            <th scope="colgroup" colspan="3" class="g-software">Open software</th>
+            <th scope="colgroup" colspan="2" class="g-process">Open processes</th>
+          </tr>
           <tr>
             <th scope="col">Project</th>
             <th scope="col">What it does</th>
             <th scope="col" class="p">Source</th>
             <th scope="col" class="p">Standards</th>
             <th scope="col" class="p">Interfaces</th>
-            <th scope="col" class="p">Data</th>
+            <th scope="col" class="p g-start">Data</th>
             <th scope="col" class="p">Participation</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="name"><a href="https://www.imixs.org">Imixs-Workflow</a></td>
+            <td class="name"><a href="https://www.imixs.org">Imixs-Workflow</a><span class="kind">Workflow engine</span></td>
             <td class="desc">Workflow engine for human-centric business processes based on BPMN 2.0.</td>
             <td class="p" data-label="Source"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
             <td class="p" data-label="Standards"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
             <td class="p" data-label="Interfaces"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
-            <td class="p" data-label="Data"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p g-start" data-label="Data"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
             <td class="p" data-label="Participation"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+          </tr>
+          <tr>
+            <td class="name"><a href="https://github.com/SpeedBankingDe/iban-commons">IBAN Commons</a><span class="kind">Library</span></td>
+            <td class="desc">Fast, zero-dependency Java library for validating and parsing IBAN and BIC codes (ISO 13616, ISO 9362).</td>
+            <td class="p" data-label="Source"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p" data-label="Standards"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p" data-label="Interfaces"><span class="mark mark-yes" role="img" aria-label="Fulfilled"></span></td>
+            <td class="p g-start" data-label="Data"><span class="mark mark-na" role="img" aria-label="Not applicable"></span></td>
+            <td class="p" data-label="Participation"><span class="mark mark-na" role="img" aria-label="Not applicable"></span></td>
           </tr>
           <tr class="row-empty">
             <td class="name">Your project</td>
@@ -171,7 +189,7 @@
             <td class="p" data-label="Source"><span class="mark" role="img" aria-label="Not assessed"></span></td>
             <td class="p" data-label="Standards"><span class="mark" role="img" aria-label="Not assessed"></span></td>
             <td class="p" data-label="Interfaces"><span class="mark" role="img" aria-label="Not assessed"></span></td>
-            <td class="p" data-label="Data"><span class="mark" role="img" aria-label="Not assessed"></span></td>
+            <td class="p g-start" data-label="Data"><span class="mark" role="img" aria-label="Not assessed"></span></td>
             <td class="p" data-label="Participation"><span class="mark" role="img" aria-label="Not assessed"></span></td>
           </tr>
         </tbody>
@@ -181,6 +199,7 @@
         <span><span class="mark mark-yes"></span> Fulfilled</span>
         <span><span class="mark mark-partial"></span> Partly fulfilled</span>
         <span><span class="mark"></span> Not fulfilled</span>
+        <span><span class="mark mark-na"></span> Not applicable</span>
       </div>
     </div>
   </section>

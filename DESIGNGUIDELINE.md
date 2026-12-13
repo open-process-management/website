@@ -108,7 +108,7 @@ The five principles belong together, so they always stay in **one** list (`.prin
 - `.principle.p-software` (blue): Open Source, Open Standards, Open Interfaces
 - `.principle.p-process` (green): Open Data, Open Participation
 
-The check question (`.check`) sits in a rounded box tinted with the group colour (`--info-bg` / `--tip-bg`).
+The check cell (`.check`) is tinted with the group colour (`--info-bg` / `--tip-bg`) and fills the whole cell: a full-height column on desktop, a band at the bottom of each row on mobile.
 
 A small legend above the list (`.principle-legend` with `.lg-software` / `.lg-process`) names the two groups and the question each one answers.
 

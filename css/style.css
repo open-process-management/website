@@ -90,10 +90,10 @@ a:hover { text-decoration-color: var(--ink); }
 .nav a:hover { color: var(--ink); background: var(--tint); }
 
 /* ---------- Hero ---------- */
-.hero { padding: clamp(3.5rem, 9vw, 7rem) 0 clamp(3rem, 7vw, 5.5rem); }
+.hero { padding: clamp(3.5rem, 9vw, 7rem) 0 clamp(3.5rem, 7vw, 5.5rem); }
 .hero .wrap { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
 @media (min-width: 60rem) { .hero .wrap { grid-template-columns: 5fr 6fr; } }
-.hero h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; margin-bottom: 1.5rem; }
+.hero h1 { font-size: clamp(2.5rem, 6vw, 3.7rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; margin-bottom: 1.5rem; }
 .hero .lead { font-size: 1.2rem; color: var(--muted); max-width: 30em; }
 .hero .lead strong { color: var(--ink); font-weight: 600; }
 .eyebrow {
@@ -138,13 +138,14 @@ a:hover { text-decoration-color: var(--ink); }
 /* ---------- Sections ---------- */
 section.block { padding: clamp(3.5rem, 8vw, 6rem) 0; border-top: 1px solid var(--line); }
 .intro { font-size: 1.15rem; color: var(--muted); }
+.intro-stance { color: var(--ink); font-weight: 500; }
 
 /* Manifesto principles */
 /* One list, two groups: open software (blue, 1-3) and open processes (green, 4-5) */
 .principle-legend { list-style: none; margin: 2.5rem 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; font-family: var(--sans); font-size: 0.9rem; color: var(--muted); }
-.principle-legend li { display: flex; align-items: baseline; gap: 0.5rem; }
-.principle-legend li::before { content: ""; flex: none; width: 0.7rem; height: 0.7rem; border-radius: 3px; background: var(--group-color); align-self: center; }
-.principle-legend strong { color: var(--ink); font-weight: 600; }
+.principle-legend li { display: block; }
+.principle-legend li::before { content: ""; display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.5rem; border-radius: 3px; background: var(--group-color); vertical-align: -0.05em; }
+.principle-legend strong { color: var(--ink); font-weight: 600; margin-right: 0.4rem; }
 .lg-software, .p-software { --group-color: var(--info-border); --group-bg: var(--info-bg); }
 .lg-process,  .p-process  { --group-color: var(--tip-border);  --group-bg: var(--tip-bg); }
 .principles { list-style: none; margin: 0; padding: 0; counter-reset: principle; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
@@ -162,7 +163,17 @@ section.block { padding: clamp(3.5rem, 8vw, 6rem) 0; border-top: 1px solid var(-
   color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums;
 }
 .principle p { margin: 0; }
-.principle .check { font-family: var(--sans); font-size: 0.9rem; color: var(--ink-soft); background: var(--group-bg, var(--subtle)); border-radius: 8px; padding: 0.75rem 1rem; align-self: start; }
+/* Check cell: tinted with the group colour, filling the whole cell */
+.principle .check {
+  font-family: var(--sans); font-size: 0.9rem; color: var(--ink-soft);
+  background: var(--group-bg, var(--subtle));
+  /* mobile: full-width band at the bottom of the row */
+  margin: 0.5rem -1.75rem -1.5rem; padding: 1rem 1.75rem;
+}
+@media (min-width: 52rem) {
+  /* desktop: full-height column on the right */
+  .principle .check { align-self: stretch; margin: -1.5rem -1.75rem -1.5rem 0; padding: 1.5rem 1.75rem; }
+}
 .principle .check strong { color: var(--ink); display: block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 0.15rem; }
 
 .manifesto-links { margin-top: 2rem; font-family: var(--sans); color: var(--muted); }
